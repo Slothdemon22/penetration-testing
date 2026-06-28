@@ -1,0 +1,36 @@
+---
+description: Visual markdown style and navigation format for notes
+alwaysApply: true
+---
+
+# Markdown Visual Style (Always On)
+
+## Core Style
+
+- Use clear heading hierarchy with `#`, `##`, `###` and split major sections with `---`.
+- Do not use dense paragraphs; keep content as short paragraphs, bullets, and callouts.
+- Prefer high-visibility callouts: `> [!INFO]`, `> [!TIP]`, `> [!CAUTION]`.
+- Use standalone fenced code blocks for commands with proper language tags (`bash`, `msf`, `powershell`, `cmd`).
+- Always use spacious formatting by inserting double newlines (at least one completely blank line) to separate list items (both ordered and unordered), paragraphs, headers, blockquotes/callouts, and code blocks to ensure text is never crowded.
+
+## Capitalization Rule
+
+- For headings and markdown link labels, capitalize the first letter of each word.
+- Keep paths/URLs unchanged; only the visible link text should be title-cased.
+
+## Subpage Layout Rule (No Table Layout)
+
+For hub/index notes, format subpages like this:
+
+### Subpage Name
+
+One short sentence describing what is inside.
+[Open Subpage Name](./relative/path/to/file.md)
+
+- Use heading + short paragraph + direct link.
+- Do not use table layout for subpage navigation sections.
+
+## Scannability Rule
+
+- A reader should locate the needed command or link in under a few seconds.
+- Keep sections concise and action-oriented; avoid unnecessary filler text.

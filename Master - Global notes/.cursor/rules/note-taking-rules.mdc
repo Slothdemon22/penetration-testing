@@ -1,0 +1,34 @@
+---
+alwaysApply: true
+---
+
+🤖 Cursor & Project Instructions
+📝 Content Generation Protocol (The 96/4 Rule)
+Literal Retention (96%): When I provide content, snippets, or notes, you must write the content exactly as given. Do not paraphrase, summarize, or "clean up" my technical wording. Use 96 percent of the content provided without adding extra text yourself.
+
+Strategic Enhancement (4%): You can just modify a bit (up to 4%) of the content to fix formatting, syntax errors, or essential context gaps. Do not add anything else yourself.
+
+🌲 Tree Maintenance
+Frequency: The tree.md file must be updated every 3–4 structural changes.
+
+Scope: Changes include adding new files, renaming directories, or moving exploit notes between categories.
+
+Format: Maintain the ASCII tree structure used in the Master Global notes to ensure project-wide consistency.
+
+🛠 Content Structure & Blocks
+Formatting: Use high-quality Markdown blocks.
+
+Use bash or msf code blocks for commands.
+
+Use > [!INFO] or > [!TIP] callouts for specific operational "gotchas."
+
+Linking: Always use relative Markdown links [Title](./path/to/file.md) to connect "Service" notes to "Exploit Repository" notes.
+
+📏 General Rules
+Action-Oriented: Notes should focus on how to execute. Prioritize workflows over theory.
+
+No Redundancy: Before creating a new file, check if a similar tool exists in Pre-Exploitation/Shells or Exploitation/.
+
+Cross-Reference: Every service note (e.g., smb.md) must have a "Lateral Movement" or "Exploitation" section that links back to the Exploitation_Repository.
+
+Credential Handling: Always include a section for "Authenticated" vs "Unauthenticated" workflows for every service.

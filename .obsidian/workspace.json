@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "f1875f65af20906f",
+    "type": "split",
+    "children": [
+      {
+        "id": "092f12c09ce3a64e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "46ce902af03a07d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Master - Global notes/Post-Exploitation/Common Shell Upgrades.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Common Shell Upgrades"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a4f8f45077d783b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "24746eef8b667fb5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6d55a7a15a847e78",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2cf0e1495c39b87e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cba018b1a82e9498",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d766943bb0c667bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "1d64448d40e7e1fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cedde20b5b15996c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Master - Global notes/Post-Exploitation/Common Shell Upgrades.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Common Shell Upgrades"
+            }
+          },
+          {
+            "id": "9f489b9c358469ac",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Master - Global notes/Pre-Exploitation/Pre-Exploitation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Pre-Exploitation"
+            }
+          },
+          {
+            "id": "47e255d71c832ff1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "280612e7dd94713f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9e2327ddc1a8b624",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Master - Global notes/Pre-Exploitation/Pre-Exploitation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Pre-Exploitation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "46ce902af03a07d0",
+  "lastOpenFiles": [
+    "Master - Global notes/Post-Exploitation/Post-Exploitation.md",
+    "Master - Global notes/Pre-Exploitation/Pre-Exploitation.md",
+    "Master - Global notes/Pre-Exploitation/Shells/Shells.md",
+    "Master - Global notes/Exploitation/Web Attacks/Command Injection/Subpages/Bypassing Blacklisted Commands.md",
+    "Master - Global notes/Exploitation/Web Attacks/Command Injection/Command Injection.md",
+    "Master - Global notes/Exploitation/Web Attacks/Command Injection/Subpages/Filter Evasion.md",
+    "Master - Global notes/Exploitation/Web Attacks/Web Attacks.md",
+    "Master - Global notes/Exploitation/Exploitation.md",
+    "Master - Global notes/Post-Exploitation/password_attacks_central/01_cracking_basics/john the ripper.md",
+    "Master - Global notes/Post-Exploitation/password_attacks_central/01_cracking_basics/01_cracking_basics.md",
+    "Master - Global notes/Post-Exploitation/password_attacks_central/password_attacks_central.md",
+    "Master - Global notes/Post-Exploitation/password_attacks_central/03_linux_secrets/03_linux_secrets.md",
+    "Master - Global notes/Post-Exploitation/password_attacks_central/03_linux_secrets/Linux_Credential_Hunting/Linux_Credential_Hunting.md",
+    "Master - Global notes/Information gathering/Services enumeration/Services/ftp.md",
+    "Master - Global notes/Post-Exploitation/Common Shell Upgrades.md",
+    "Master - Global notes/Pre-Exploitation/File Transfers/Subpages/Linux File Transfer — Uploads (Exfiltration).md",
+    "Master - Global notes/Pre-Exploitation/File Transfers/File Transfers.md",
+    "Master - Global notes/Information gathering/Services enumeration/Services/Services.md",
+    "Master - Global notes/Information gathering/Services enumeration/Services enumeration.md",
+    "Master - Global notes/Information gathering/Information gathering.md",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/Exploitation_Repository.md",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/web apps and cms/web apps and cms.md",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/web apps and cms/Exploit: rConfig 3.9.6 (RCE).md",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/network service exploits/EternalBlue_Exploit_Windows_7_2008_2012_2016.md",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/network service exploits/network service exploits.md",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/network service exploits/Automated SMB Authenticated PsExec.md",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/network service exploits",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/web apps and cms",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/Subpages",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/Network Service Exploits",
+    "Master - Global notes/Pre-Exploitation/Exploitation_Repository/Web Apps and CMS",
+    "Master - Global notes/Exploitation/Web Attacks/IDOR/Subpages",
+    "Master - Global notes/Exploitation/Web Attacks/IDOR",
+    "Master - Global notes/Exploitation/Web Attacks/SQL Injection/Subpages",
+    "Master - Global notes/Exploitation/Web Attacks/SQL Injection",
+    "Master - Global notes/Exploitation/Web Attacks/Command Injection/Subpages"
+  ]
+}
